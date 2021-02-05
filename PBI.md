@@ -4,4 +4,4 @@ Som användare vill jag kunna spara mina poäng för att förbättra min profil 
 
 Som användare vill jag kunna logga in och ut från mitt konto 
 
-Som användare vill jag kunna redigera min profil
+Som användare vill jag kunna redigera min profilbild
