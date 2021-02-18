@@ -4,7 +4,7 @@
 
 ##### Som användare vill jag kunna navigera runt appen smidigt och lätt,  så att jag kan hitta vad jag vill.
 
-##### Som en användare vill jag att appen har snygga färger, fonter, så att jag kan läsa utan jag blir trött.
+##### Som en spelare vill jag att appen har snygga färger, fonter, så att den matchar appens tema.
 
 ##### Som användare vill jag ha en inbjudnings funktion så jag kan bjuda in vänner.
 
