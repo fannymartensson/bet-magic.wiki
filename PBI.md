@@ -22,4 +22,4 @@
 
 ##### As the developer I would like to simplify the css to improve code standard.  
 
-##### As a user I would like to be able to compete with friends.
+##### As a user I would like to be able to play multiplayer and compete with others.
