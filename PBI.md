@@ -12,10 +12,12 @@
 
 ## Sprint 2
 
-##### Som användare vill jag kunna göra en personlig profil med profilbild och information om mig.
+##### As a user I would like to be able to personalize my profile page.
 
-##### Som användare vill jag kunna spara mina poäng för att förbättra min profil och visa mina vänner.
+##### As a user I would like to store my highscores to improve my profile and show my friends.
 
-##### Som användare vill jag kunna göra en insats på spel beroende på hur säker jag är på att vinna, så att jag kan maximera min vinst.
+##### As a user I would like to make bets depending on how sure I am of winning, to maximize my profit.
 
-##### Som ägare av spelsidan vill jag att mina användare ska stanna kvar och återkomma till min hemsida genom att ge dem möjligheten att förbättra sin profil över tid.
+##### As the owner of the web application I would like my users to stay longer and return by giving them the opportunity to improve their profile page over time.
+
+##### Simplify the css  
