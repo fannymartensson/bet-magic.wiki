@@ -20,4 +20,6 @@
 
 ##### As the owner of the web application I would like my users to stay longer and return by giving them the opportunity to improve their profile page over time.
 
-##### Simplify the css  
+##### As the developer I would like to simplify the css to improve code standard.  
+
+##### As a user I would like to be able to compete with friends.
