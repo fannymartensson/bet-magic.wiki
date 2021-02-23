@@ -1,5 +1,5 @@
-# Definition Of Done
-### Bet Magic
+## Definition Of Done
+
 
 1. No errors in our automatic Lint or Prettier
 2. No errors or warnings in the console.
