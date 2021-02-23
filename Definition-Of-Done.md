@@ -1,4 +1,4 @@
-## Definition Of Done
+## Our criterias
 
 
 1. No errors in our automatic Lint or Prettier
