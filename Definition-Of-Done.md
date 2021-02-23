@@ -1,4 +1,4 @@
-#Definition Of Done
+# Definition Of Done
 ### Bet Magic
 
 1. No errors in our automatic Lint or Prettier
